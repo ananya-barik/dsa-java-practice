@@ -1,4 +1,4 @@
-package src.arrays;
+package arrays;
 
 public class constantWindow{
     public static void main(String[] args) {

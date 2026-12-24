@@ -1,4 +1,4 @@
-package src.arrays;
+package arrays;
 
 public class missingNumbers {
     public static int missingNumber(int[] nums) {

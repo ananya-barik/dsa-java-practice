@@ -1,4 +1,4 @@
-package src.arrays;
+package arrays;
 
 public class KadanesAlgorithm {
     public static int maxSubArray(int[] nums) {
