@@ -1,4 +1,6 @@
+package arrays;
 import java.util.Arrays;
+
 
 public class powofKsubarray_I {
 
